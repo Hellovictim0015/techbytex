@@ -60,7 +60,7 @@ const cookieSections = [
         <div className="mt-6 space-y-6">
             <div>
                 <h4 className="text-lg font-bold text-slate-900 flex items-center gap-2 mb-2">
-                    <span className="w-3 h-3 rounded-full bg-[#7C3AED]"></span> Strictly Necessary Cookies
+                    <span className="w-3 h-3 rounded-full bg-[#D62828]"></span> Strictly Necessary Cookies
                 </h4>
                 <p>These cookies are essential for you to browse the website and use its features, such as accessing secure areas of the site. These cookies will generally be first-party session cookies.</p>
             </div>
@@ -107,7 +107,7 @@ const cookieSections = [
           You can control and/or delete cookies as you wish. You can delete all cookies that are already on your computer and you can set most browsers to prevent them from being placed. If you do this, however, you may have to manually adjust some preferences every time you visit a site and some services and functionalities may not work.
         </p>
         <p>
-          To find out more about cookies, including how to see what cookies have been set and how to manage and delete them, visit <a href="https://www.aboutcookies.org/" target="_blank" rel="noopener noreferrer" className="text-[#7C3AED] hover:underline font-medium">wikipedia.org, www.allaboutcookies.org, or www.aboutcookies.org.</a>
+          To find out more about cookies, including how to see what cookies have been set and how to manage and delete them, visit <a href="https://www.aboutcookies.org/" target="_blank" rel="noopener noreferrer" className="text-[#D62828] hover:underline font-medium">wikipedia.org, www.allaboutcookies.org, or www.aboutcookies.org.</a>
         </p>
       </>
     )
@@ -134,7 +134,7 @@ const cookieSections = [
         <ul className="list-none pl-0 space-y-3 mt-4">
           <li className="flex items-center gap-3">
             <span className="font-bold text-slate-900">By email:</span> 
-            <a href="mailto:privacy@techbytex.in" className="text-[#7C3AED] hover:underline">privacy@techbytex.in</a>
+            <a href="mailto:privacy@techbytex.in" className="text-[#D62828] hover:underline">privacy@techbytex.in</a>
           </li>
         </ul>
       </>
@@ -149,13 +149,13 @@ const CookiePolicyPage = () => {
       {/* --- Header Section --- */}
       <section className="relative pt-32 pb-20 px-6 bg-slate-50 border-b border-slate-100 overflow-hidden">
          {/* Decorative Background */}
-         <div className="absolute top-0 right-0 w-[500px] h-[500px] bg-[#7C3AED]/5 rounded-full blur-[100px] translate-x-1/2 -translate-y-1/2 pointer-events-none" />
+         <div className="absolute top-0 right-0 w-[500px] h-[500px] bg-[#D62828]/5 rounded-full blur-[100px] translate-x-1/2 -translate-y-1/2 pointer-events-none" />
         
         <div className="max-w-4xl mx-auto text-center relative z-10">
           <motion.div
             initial={{ opacity: 0, y: 10 }}
             animate={{ opacity: 1, y: 0 }}
-            className="inline-flex items-center gap-2 py-1.5 px-4 rounded-full bg-[#7C3AED]/10 text-[#7C3AED] text-xs font-bold tracking-widest uppercase mb-6"
+            className="inline-flex items-center gap-2 py-1.5 px-4 rounded-full bg-[#D62828]/10 text-[#D62828] text-xs font-bold tracking-widest uppercase mb-6"
           >
             <Info size={14} /> Policy Document
           </motion.div>
@@ -195,9 +195,9 @@ const CookiePolicyPage = () => {
                   <li key={section.id}>
                     <a 
                       href={`#${section.id}`}
-                      className="flex items-center gap-3 px-3 py-2 rounded-lg text-sm font-medium text-slate-600 hover:text-[#7C3AED] hover:bg-[#7C3AED]/5 transition-all group"
+                      className="flex items-center gap-3 px-3 py-2 rounded-lg text-sm font-medium text-slate-600 hover:text-[#D62828] hover:bg-[#D62828]/5 transition-all group"
                     >
-                      <span className="text-slate-400 group-hover:text-[#7C3AED] transition-colors">
+                      <span className="text-slate-400 group-hover:text-[#D62828] transition-colors">
                         {section.icon}
                       </span>
                       {section.title}
@@ -206,7 +206,7 @@ const CookiePolicyPage = () => {
                 ))}
               </ul>
               <div className="mt-8 pt-6 border-t border-slate-200">
-                <Link href="/contact" className="flex items-center gap-2 text-sm font-bold text-[#7C3AED] hover:gap-3 transition-all">
+                <Link href="/contact" className="flex items-center gap-2 text-sm font-bold text-[#D62828] hover:gap-3 transition-all">
                   Have questions? <ArrowRight size={16} />
                 </Link>
               </div>
@@ -228,7 +228,7 @@ const CookiePolicyPage = () => {
                   className="scroll-mt-32" 
                 >
                   <div className="flex items-center gap-3 mb-6 pb-3 border-b border-slate-100">
-                    <div className="w-10 h-10 rounded-full bg-[#7C3AED]/10 flex items-center justify-center text-[#7C3AED]">
+                    <div className="w-10 h-10 rounded-full bg-[#D62828]/10 flex items-center justify-center text-[#D62828]">
                         {section.icon}
                     </div>
                     <h2 className="text-2xl font-bold text-slate-900">
@@ -246,7 +246,7 @@ const CookiePolicyPage = () => {
             {/* Bottom CTA */}
             <div className="mt-16 p-8 bg-slate-50 rounded-2xl border border-slate-100 text-center">
                 <p className="text-slate-600 mb-4 font-medium">Need more details regarding cookies?</p>
-                <Link href="/contact" className="inline-flex px-6 py-3 bg-[#7C3AED] hover:bg-[#6D28D9] text-white rounded-full font-bold transition-all shadow-lg shadow-violet-200/50">
+                <Link href="/contact" className="inline-flex px-6 py-3 bg-[#D62828] hover:bg-[#A51C1C] text-white rounded-full font-bold transition-all shadow-lg shadow-red-200/50">
                     Contact Us
                 </Link>
             </div>

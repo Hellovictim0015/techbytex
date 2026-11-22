@@ -106,10 +106,10 @@ const ValuesDemo = () => {
         border: 'border-blue-200'
       },
       purple: {
-        bg: 'bg-purple-500',
-        light: 'bg-purple-100',
-        text: 'text-purple-600',
-        border: 'border-purple-200'
+        bg: 'bg-red-500',
+        light: 'bg-red-100',
+        text: 'text-red-600',
+        border: 'border-red-200'
       },
       orange: {
         bg: 'bg-orange-500',

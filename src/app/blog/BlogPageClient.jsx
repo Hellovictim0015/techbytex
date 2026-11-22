@@ -27,7 +27,7 @@ const BlogPage = ({ posts: blogPosts, categories }) => {
       <section className="bg-white border-b border-slate-100 pt-20 pb-16 px-6 mt-10 lg:mt-0">
         <div className="max-w-7xl mx-auto">
           <div className="max-w-3xl mb-12">
-            <span className="inline-block py-1 px-3 rounded-full bg-[#7C3AED]/10 text-[#7C3AED] text-xs font-bold tracking-widest uppercase mb-4">
+            <span className="inline-block py-1 px-3 rounded-full bg-[#D62828]/10 text-[#D62828] text-xs font-bold tracking-widest uppercase mb-4">
               TechByteX Blog
             </span>
             <h1 className="text-4xl md:text-6xl font-extrabold text-slate-900 tracking-tight mb-5">
@@ -47,7 +47,7 @@ const BlogPage = ({ posts: blogPosts, categories }) => {
                 value={searchQuery}
                 onChange={(event) => setSearchQuery(event.target.value)}
                 placeholder="Search articles"
-                className="w-full rounded-xl border border-slate-200 bg-white py-3 pl-11 pr-4 text-slate-900 outline-none transition focus:border-[#7C3AED] focus:ring-2 focus:ring-[#7C3AED]/20"
+                className="w-full rounded-xl border border-slate-200 bg-white py-3 pl-11 pr-4 text-slate-900 outline-none transition focus:border-[#D62828] focus:ring-2 focus:ring-[#D62828]/20"
               />
             </label>
             <div className="flex gap-2 overflow-x-auto pb-1">
@@ -58,7 +58,7 @@ const BlogPage = ({ posts: blogPosts, categories }) => {
                   onClick={() => setActiveCategory(category)}
                   className={`whitespace-nowrap rounded-full px-4 py-2 text-sm font-semibold transition ${
                     activeCategory === category
-                      ? "bg-[#7C3AED] text-white"
+                      ? "bg-[#D62828] text-white"
                       : "bg-slate-100 text-slate-600 hover:bg-slate-200"
                   }`}
                 >
@@ -75,7 +75,7 @@ const BlogPage = ({ posts: blogPosts, categories }) => {
                 <div className="relative h-72 md:h-auto overflow-hidden">
                   <Image src={featuredPost.image} alt={featuredPost.title} fill className="object-cover opacity-80 group-hover:scale-105 transition-transform duration-700" />
                   <div className="absolute top-6 left-6">
-                    <span className="px-3 py-1 bg-[#7C3AED] text-white text-xs font-bold uppercase tracking-wider rounded-full">Featured</span>
+                    <span className="px-3 py-1 bg-[#D62828] text-white text-xs font-bold uppercase tracking-wider rounded-full">Featured</span>
                   </div>
                 </div>
                 <div className="p-8 lg:p-12 flex flex-col justify-center">
@@ -84,9 +84,9 @@ const BlogPage = ({ posts: blogPosts, categories }) => {
                     {/* ✅ Updated author access */}
                     <span className="flex items-center gap-1"><User size={14} /> {featuredPost.author.name}</span>
                   </div>
-                  <h2 className="text-3xl font-bold text-white mb-4 leading-tight group-hover:text-[#A78BFA] transition-colors">{featuredPost.title}</h2>
+                  <h2 className="text-3xl font-bold text-white mb-4 leading-tight group-hover:text-[#FF4D3D] transition-colors">{featuredPost.title}</h2>
                   <p className="text-slate-300 mb-6 text-lg leading-relaxed">{featuredPost.excerpt}</p>
-                  <span className="inline-flex items-center gap-2 text-[#7C3AED] font-bold group-hover:gap-3 transition-all">Read Article <ArrowRight size={18} /></span>
+                  <span className="inline-flex items-center gap-2 text-[#D62828] font-bold group-hover:gap-3 transition-all">Read Article <ArrowRight size={18} /></span>
                 </div>
               </Link>
             </motion.div>
@@ -104,7 +104,7 @@ const BlogPage = ({ posts: blogPosts, categories }) => {
                   <div className="relative aspect-[16/9] overflow-hidden bg-slate-100">
                     <Image src={post.image} alt={post.title} fill className="object-cover transition-transform duration-500 group-hover:scale-105" />
                     <div className="absolute top-4 left-4">
-                      <span className="px-3 py-1 bg-white/90 backdrop-blur-sm text-[#7C3AED] text-xs font-bold uppercase tracking-wider rounded-full flex items-center gap-1">
+                      <span className="px-3 py-1 bg-white/90 backdrop-blur-sm text-[#D62828] text-xs font-bold uppercase tracking-wider rounded-full flex items-center gap-1">
                         <Tag size={12} /> {post.category}
                       </span>
                     </div>
@@ -116,10 +116,10 @@ const BlogPage = ({ posts: blogPosts, categories }) => {
                       {/* ✅ Updated author access */}
                       <span>{post.author.name}</span>
                     </div>
-                    <h3 className="text-xl font-bold text-slate-900 mb-3 leading-snug group-hover:text-[#7C3AED] transition-colors line-clamp-2">{post.title}</h3>
+                    <h3 className="text-xl font-bold text-slate-900 mb-3 leading-snug group-hover:text-[#D62828] transition-colors line-clamp-2">{post.title}</h3>
                     <p className="text-slate-500 text-sm leading-relaxed mb-6 line-clamp-3 flex-grow">{post.excerpt}</p>
                     <div className="mt-auto">
-                      <span className="inline-flex items-center gap-1 text-sm font-bold text-[#7C3AED] group-hover:gap-2 transition-all">Read More <ArrowRight size={16} /></span>
+                      <span className="inline-flex items-center gap-1 text-sm font-bold text-[#D62828] group-hover:gap-2 transition-all">Read More <ArrowRight size={16} /></span>
                     </div>
                   </div>
                 </Link>

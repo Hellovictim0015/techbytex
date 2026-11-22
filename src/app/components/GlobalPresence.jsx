@@ -200,7 +200,7 @@ const GlobalPresence = () => {
                   <div className="absolute top-4 left-4">
                     <span className={`px-3 py-1 rounded-full text-xs font-medium ${
                       office?.type === 'Headquarters' ?'bg-emerald-500 text-white' 
-                        : office?.type === 'Regional Hub' ?'bg-blue-500 text-white' :'bg-purple-500 text-white'
+                        : office?.type === 'Regional Hub' ?'bg-blue-500 text-white' :'bg-red-500 text-white'
                     }`}>
                       {office?.type}
                     </span>

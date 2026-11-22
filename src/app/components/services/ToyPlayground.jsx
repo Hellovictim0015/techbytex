@@ -132,7 +132,7 @@ export default function ToyPlayground() {
       {STARS.map((s, i) => (
         <motion.span
           key={i}
-          className="absolute rounded-full bg-[#7C3AED]"
+          className="absolute rounded-full bg-[#D62828]"
           style={{ left: s.left, top: s.top, width: s.size, height: s.size }}
           animate={{ opacity: [0.15, 0.7, 0.15], scale: [1, 1.6, 1] }}
           transition={{ duration: 2.8, delay: s.delay, repeat: Infinity }}

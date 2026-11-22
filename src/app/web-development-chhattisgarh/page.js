@@ -43,9 +43,9 @@ export default function ChhattisgarhHubPage() {
 
       {/* Hero */}
       <section className="relative py-20 lg:py-28 px-6 mt-16 lg:mt-0 overflow-hidden">
-        <div className="absolute top-0 right-0 w-[600px] h-[600px] bg-[#7C3AED]/5 rounded-full blur-[120px] translate-x-1/2 -translate-y-1/2 pointer-events-none" />
+        <div className="absolute top-0 right-0 w-[600px] h-[600px] bg-[#D62828]/5 rounded-full blur-[120px] translate-x-1/2 -translate-y-1/2 pointer-events-none" />
         <div className="max-w-5xl mx-auto relative z-10">
-          <div className="inline-flex items-center gap-2 py-1.5 px-4 rounded-full bg-[#7C3AED]/10 text-[#7C3AED] text-xs font-bold tracking-widest uppercase mb-6">
+          <div className="inline-flex items-center gap-2 py-1.5 px-4 rounded-full bg-[#D62828]/10 text-[#D62828] text-xs font-bold tracking-widest uppercase mb-6">
             <MapPin size={14} /> Serving all of Chhattisgarh
           </div>
           <h1 className="text-3xl md:text-5xl font-extrabold text-slate-900 tracking-tight mb-6 leading-tight">
@@ -57,7 +57,7 @@ export default function ChhattisgarhHubPage() {
             Bastar, Surguja, and every industrial town in between. Pick your city below for content and
             pricing built specifically around your local market.
           </p>
-          <Link href="/contact" className="inline-block px-8 py-4 bg-[#7C3AED] hover:bg-[#6D28D9] text-white rounded-xl font-bold shadow-lg shadow-violet-200 transition-all">
+          <Link href="/contact" className="inline-block px-8 py-4 bg-[#D62828] hover:bg-[#A51C1C] text-white rounded-xl font-bold shadow-lg shadow-red-200 transition-all">
             Get a Free Quote
           </Link>
         </div>
@@ -76,13 +76,13 @@ export default function ChhattisgarhHubPage() {
             <Link
               key={city.slug}
               href={`/web-development-${city.slug}`}
-              className="group bg-white rounded-2xl p-6 border border-slate-100 shadow-sm hover:shadow-xl hover:shadow-[#7C3AED]/10 hover:-translate-y-1 transition-all duration-300"
+              className="group bg-white rounded-2xl p-6 border border-slate-100 shadow-sm hover:shadow-xl hover:shadow-[#D62828]/10 hover:-translate-y-1 transition-all duration-300"
             >
-              <h3 className="text-lg font-bold text-slate-900 mb-1 group-hover:text-[#7C3AED] transition-colors">
+              <h3 className="text-lg font-bold text-slate-900 mb-1 group-hover:text-[#D62828] transition-colors">
                 {city.name}
               </h3>
               <p className="text-sm text-slate-500 mb-4">{city.region}</p>
-              <span className="inline-flex items-center text-sm font-semibold text-[#7C3AED]">
+              <span className="inline-flex items-center text-sm font-semibold text-[#D62828]">
                 View {city.name} page <ArrowRight size={14} className="ml-1 group-hover:translate-x-1 transition-transform" />
               </span>
             </Link>

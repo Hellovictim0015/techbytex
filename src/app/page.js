@@ -1,6 +1,7 @@
 import Homee from "../app/pages/Home";
 import JsonLd from "./components/JsonLd";
-import { breadcrumbSchema, createMetadata } from "./lib/seo";
+import { breadcrumbSchema, createMetadata, faqPageSchema } from "./lib/seo";
+import { HOME_FAQS } from "./components/home/FounderFaq";
 
 export const metadata = createMetadata({
   title: "App Development, Website Development & Custom Software Company",
@@ -16,7 +17,7 @@ export const revalidate = 300;
 export default function Home() {
   return (
     <>
-      <JsonLd data={breadcrumbSchema([{ name: "Home", path: "/" }])} />
+      <JsonLd data={[breadcrumbSchema([{ name: "Home", path: "/" }]), faqPageSchema(HOME_FAQS)]} />
       <Homee/>
     </>
   );

@@ -3,7 +3,7 @@ import { useRef } from "react";
 import Image from "next/image";
 import { motion, useMotionValue, useScroll, useTransform, useReducedMotion } from "framer-motion";
 
-const BRAND = "#7C3AED";
+const BRAND = "#D62828";
 
 // Code that pours out of the browser while the site is being built. x and y
 // are offsets from the browser's centre as % of the column width (cqw), so
@@ -36,7 +36,7 @@ function CodeChip({ chip, progress }) {
   return (
     <motion.span
       style={{ x, y, rotate, scale, opacity }}
-      className="absolute left-1/2 top-1/2 z-20 -translate-x-1/2 -translate-y-1/2 whitespace-nowrap rounded-md border border-[#7C3AED]/30 bg-white px-2.5 py-1 font-mono text-[10px] font-semibold text-[#6D28D9] shadow-md shadow-[#7C3AED]/10 sm:text-xs"
+      className="absolute left-1/2 top-1/2 z-20 -translate-x-1/2 -translate-y-1/2 whitespace-nowrap rounded-md border border-[#D62828]/30 bg-white px-2.5 py-1 font-mono text-[10px] font-semibold text-[#A51C1C] shadow-md shadow-[#D62828]/10 sm:text-xs"
     >
       {chip.text}
     </motion.span>
@@ -60,7 +60,7 @@ function Step({ step, index, progress }) {
   const opacity = useTransform(progress, [start - 0.05, start + 0.05, end - 0.05, end + 0.05], [0.35, 1, 1, 0.35]);
   return (
     <motion.li style={{ opacity }} className="flex gap-4">
-      <span className="mt-0.5 font-serif text-2xl italic text-[#7C3AED]">0{index + 1}</span>
+      <span className="mt-0.5 font-serif text-2xl italic text-[#D62828]">0{index + 1}</span>
       <div>
         <p className="font-serif text-lg font-semibold text-slate-900">{step.title}</p>
         <p className="text-sm text-slate-500">{step.text}</p>
@@ -97,7 +97,7 @@ function Developer({ progress, still }) {
         />
       )}
       {/* laptop */}
-      <path d="M150 120 L165 72 L222 72 L208 120 Z" fill="#F5F3FF" stroke="#334155" strokeWidth="3" strokeLinejoin="round" />
+      <path d="M150 120 L165 72 L222 72 L208 120 Z" fill="#FFF8F7" stroke="#334155" strokeWidth="3" strokeLinejoin="round" />
       {lines.map((at, i) => (
         <LaptopLine key={i} progress={progress} at={at} i={i} />
       ))}
@@ -121,7 +121,7 @@ function Developer({ progress, still }) {
         <circle cx="142" cy="112" r="5" fill="#FDE2C4" stroke="#334155" strokeWidth="2" />
       </motion.g>
       <motion.g {...typingAlt}>
-        <path d="M80 86 L110 104 L152 114" fill="none" stroke="#6D28D9" strokeWidth="8" strokeLinecap="round" strokeLinejoin="round" />
+        <path d="M80 86 L110 104 L152 114" fill="none" stroke="#A51C1C" strokeWidth="8" strokeLinecap="round" strokeLinejoin="round" />
         <circle cx="154" cy="114" r="5" fill="#FDE2C4" stroke="#334155" strokeWidth="2" />
       </motion.g>
     </svg>
@@ -138,7 +138,7 @@ function LaptopLine({ progress, at, i }) {
       width={widths[i]}
       height="3"
       rx="1.5"
-      fill={i % 2 ? "#A78BFA" : BRAND}
+      fill={i % 2 ? "#FF4D3D" : BRAND}
       style={{ scaleX, transformOrigin: `${172 - i * 3}px 0px`, transformBox: "view-box" }}
     />
   );
@@ -160,21 +160,21 @@ export default function WebsiteBuildScroll() {
 
   return (
     <section ref={ref} className={reduce ? "relative" : "relative h-[280vh]"} aria-label="How we build websites">
-      <div className={`${reduce ? "" : "sticky top-0 h-screen"} overflow-hidden bg-[#FBFAFF]`}>
+      <div className={`${reduce ? "" : "sticky top-0 h-screen"} overflow-hidden bg-[#FFF8F7]`}>
         {/* classic paper grid */}
         <div
           className="absolute inset-0 opacity-[0.35]"
           style={{
             backgroundImage:
-              "linear-gradient(#7C3AED14 1px, transparent 1px), linear-gradient(90deg, #7C3AED14 1px, transparent 1px)",
+              "linear-gradient(#D6282814 1px, transparent 1px), linear-gradient(90deg, #D6282814 1px, transparent 1px)",
             backgroundSize: "32px 32px",
           }}
         />
         <div className="relative mx-auto grid h-full max-w-7xl content-center items-center gap-4 px-6 pt-20 pb-6 lg:grid-cols-[1fr_1.35fr] lg:gap-12 lg:pt-24 lg:pb-10">
           <div className="relative z-30 flex flex-col">
-            <span className="text-xs font-bold uppercase tracking-[0.25em] text-[#7C3AED]">Website Development</span>
+            <span className="text-xs font-bold uppercase tracking-[0.25em] text-[#D62828]">Website Development</span>
             <h2 className="mt-3 font-serif text-2xl leading-tight text-slate-900 md:text-5xl">
-              Watch a website come to life, <em className="text-[#7C3AED]">line by line</em>
+              Watch a website come to life, <em className="text-[#D62828]">line by line</em>
             </h2>
             <ol className="mt-6 hidden space-y-4 md:block">
               {STEPS.map((s, i) => (
@@ -182,7 +182,7 @@ export default function WebsiteBuildScroll() {
               ))}
             </ol>
             <div className="mt-5 h-px w-full bg-slate-200">
-              <motion.div style={{ width: barWidth }} className="h-px bg-[#7C3AED]" />
+              <motion.div style={{ width: barWidth }} className="h-px bg-[#D62828]" />
             </div>
             <div className="mt-2 h-[18vh] w-full max-w-sm md:h-[22vh]">
               <Developer progress={buildProgress} still={reduce} />
@@ -195,7 +195,7 @@ export default function WebsiteBuildScroll() {
             ))}
 
             {/* browser window */}
-            <div className="relative z-10 w-[78%] max-w-[520px] overflow-hidden rounded-xl border border-slate-300 bg-white shadow-2xl shadow-[#7C3AED]/15">
+            <div className="relative z-10 w-[78%] max-w-[520px] overflow-hidden rounded-xl border border-slate-300 bg-white shadow-2xl shadow-[#D62828]/15">
               <div className="flex items-center gap-2 border-b border-slate-200 bg-slate-50 px-3 py-2">
                 <span className="h-2.5 w-2.5 rounded-full bg-slate-300" />
                 <span className="h-2.5 w-2.5 rounded-full bg-slate-300" />
@@ -218,25 +218,25 @@ export default function WebsiteBuildScroll() {
                       <span key={n}>{n}</span>
                     ))}
                   </span>
-                  <span className="rounded bg-[#7C3AED] px-1.5 py-0.5 text-[6px] font-semibold text-white sm:text-[8px]">
+                  <span className="rounded bg-[#D62828] px-1.5 py-0.5 text-[6px] font-semibold text-white sm:text-[8px]">
                     Let&apos;s Connect
                   </span>
                 </Build>
                 <div className="relative mt-2 grid grid-cols-[1.25fr_1fr] gap-2 sm:mt-3 sm:gap-3">
                   <div>
                     <Build progress={buildProgress} at={0.12}>
-                      <span className="inline-block rounded-full bg-[#7C3AED]/10 px-1.5 py-0.5 text-[5px] font-bold uppercase tracking-wider text-[#7C3AED] sm:text-[7px]">
+                      <span className="inline-block rounded-full bg-[#D62828]/10 px-1.5 py-0.5 text-[5px] font-bold uppercase tracking-wider text-[#D62828] sm:text-[7px]">
                         Website &amp; App Development · Chhattisgarh
                       </span>
                       <p className="mt-1 text-[9px] font-bold leading-[1.15] text-slate-900 sm:text-[15px]">
-                        App, Website &amp; Custom Software Development by TechByte<span className="text-[#7C3AED]">X</span>
+                        App, Website &amp; Custom Software Development by TechByte<span className="text-[#D62828]">X</span>
                       </p>
                       <p className="mt-1 hidden text-[7px] leading-snug text-slate-500 sm:block">
                         SEO-ready websites, Next.js platforms, React Native apps and custom software that scale.
                       </p>
                     </Build>
                     <Build progress={buildProgress} at={0.22} className="mt-1.5 flex gap-1 sm:mt-2">
-                      <span className="rounded bg-[#7C3AED] px-1.5 py-0.5 text-[6px] font-bold text-white sm:text-[8px]">View Portfolio →</span>
+                      <span className="rounded bg-[#D62828] px-1.5 py-0.5 text-[6px] font-bold text-white sm:text-[8px]">View Portfolio →</span>
                       <span className="rounded border border-slate-200 px-1.5 py-0.5 text-[6px] font-semibold text-slate-600 sm:text-[8px]">Free Consultation</span>
                     </Build>
                   </div>
@@ -244,7 +244,7 @@ export default function WebsiteBuildScroll() {
                     <p className="mb-1 font-sans font-semibold text-white">Cloud Architecture</p>
                     <p className="text-slate-500">{"// Scalable Microservices"}</p>
                     <p>
-                      <span className="text-[#A78BFA]">const</span> infrastructure = {"{"}
+                      <span className="text-[#FF4D3D]">const</span> infrastructure = {"{"}
                     </p>
                     <p className="pl-2">region: <span className="text-emerald-300">&apos;us-east-1&apos;</span>,</p>
                     <p className="pl-2">scaling: <span className="text-emerald-300">&apos;auto&apos;</span>,</p>
@@ -258,7 +258,7 @@ export default function WebsiteBuildScroll() {
                     { at: 0.58, title: "Custom Software" },
                   ].map((c) => (
                     <Build key={c.title} progress={buildProgress} at={c.at} className="rounded-md border border-slate-200 p-1.5 sm:p-2">
-                      <span className="block h-2.5 w-2.5 rounded bg-[#7C3AED] sm:h-3.5 sm:w-3.5" />
+                      <span className="block h-2.5 w-2.5 rounded bg-[#D62828] sm:h-3.5 sm:w-3.5" />
                       <span className="mt-1 block text-[6px] font-semibold leading-tight text-slate-800 sm:text-[8px]">{c.title}</span>
                       <span className="mt-1 block h-1 w-full rounded-full bg-slate-100" />
                     </Build>

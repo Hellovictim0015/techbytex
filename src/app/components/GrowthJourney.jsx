@@ -137,7 +137,7 @@ const GrowthJourney = () => {
     const colors = {
       emerald: { bg: 'bg-emerald-500', light: 'bg-emerald-100', text: 'text-emerald-600' },
       blue: { bg: 'bg-blue-500', light: 'bg-blue-100', text: 'text-blue-600' },
-      purple: { bg: 'bg-purple-500', light: 'bg-purple-100', text: 'text-purple-600' },
+      purple: { bg: 'bg-red-500', light: 'bg-red-100', text: 'text-red-600' },
       orange: { bg: 'bg-orange-500', light: 'bg-orange-100', text: 'text-orange-600' },
       red: { bg: 'bg-red-500', light: 'bg-red-100', text: 'text-red-600' },
       indigo: { bg: 'bg-indigo-500', light: 'bg-indigo-100', text: 'text-indigo-600' }

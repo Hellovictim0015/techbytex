@@ -1,5 +1,7 @@
-import { Geist, Geist_Mono } from "next/font/google";
+import { Geist_Mono, Manrope } from "next/font/google";
+import localFont from "next/font/local";
 import "./globals.css";
+import "./redesign.css";
 import Navbar from "./com/Navbar";
 import Footer from "./com/Footer";
 import FloatingContact from "./com/FloatingContact";
@@ -12,9 +14,20 @@ import {
   websiteSchema,
 } from "./lib/seo";
 
-const geistSans = Geist({
-  variable: "--font-geist-sans",
+// White & Red redesign: Bricolage Grotesque for headings, Manrope for text.
+// Self-hosted (src/app/fonts, SIL Open Font License): the Google-hosted
+// variable file breaks next/font under Turbopack in dev.
+const bricolage = localFont({
+  src: "./fonts/BricolageGrotesque-latin.woff2",
+  variable: "--font-bricolage",
+  weight: "500 800",
+  display: "swap",
+});
+
+const manrope = Manrope({
+  variable: "--font-manrope",
   subsets: ["latin"],
+  weight: ["400", "500", "600", "700", "800"],
 });
 
 const geistMono = Geist_Mono({
@@ -58,7 +71,7 @@ export default function RootLayout({ children }) {
     // Added lang="en-IN" for better regional targeting
     <html lang="en-IN">
       <body
-        className={`${geistSans.variable} ${geistMono.variable} antialiased relative min-h-screen`}
+        className={`${bricolage.variable} ${manrope.variable} ${geistMono.variable} antialiased relative min-h-screen`}
       >
         <Navbar />
         <JsonLd data={[organizationSchema(), localBusinessSchema(), websiteSchema(), serviceSchema()]} />

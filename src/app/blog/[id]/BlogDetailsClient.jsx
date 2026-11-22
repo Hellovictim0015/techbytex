@@ -13,7 +13,7 @@ const BlogDetailsPage = ({ post, relatedPosts = [] }) => {
     return (
       <div className="flex flex-col items-center justify-center min-h-screen bg-slate-50">
         <h2 className="text-3xl font-bold text-slate-900 mb-4">Article not found</h2>
-        <Link href="/blog" className="px-6 py-3 bg-[#7C3AED] text-white rounded-full font-bold">
+        <Link href="/blog" className="px-6 py-3 bg-[#D62828] text-white rounded-full font-bold">
           Go back to Blog
         </Link>
       </div>
@@ -25,13 +25,13 @@ const BlogDetailsPage = ({ post, relatedPosts = [] }) => {
       
       {/* --- Hero & Header --- */}
       <section className="relative pt-32 pb-20 px-6 bg-slate-50 border-b border-slate-100">
-        <div className="absolute top-0 right-0 w-[500px] h-[500px] bg-[#7C3AED]/5 rounded-full blur-[100px] translate-x-1/2 -translate-y-1/2 pointer-events-none" />
+        <div className="absolute top-0 right-0 w-[500px] h-[500px] bg-[#D62828]/5 rounded-full blur-[100px] translate-x-1/2 -translate-y-1/2 pointer-events-none" />
         <div className="max-w-4xl mx-auto text-center relative z-10">
-          <Link href="/blog" className="inline-flex items-center gap-2 text-slate-500 hover:text-[#7C3AED] font-medium mb-8 transition-colors">
+          <Link href="/blog" className="inline-flex items-center gap-2 text-slate-500 hover:text-[#D62828] font-medium mb-8 transition-colors">
             <ArrowLeft size={18} /> Back to Blog
           </Link>
           <div className="flex items-center justify-center gap-4 text-sm mb-6">
-            <span className="px-3 py-1 bg-[#7C3AED]/10 text-[#7C3AED] font-bold uppercase tracking-wider rounded-full">{post.category}</span>
+            <span className="px-3 py-1 bg-[#D62828]/10 text-[#D62828] font-bold uppercase tracking-wider rounded-full">{post.category}</span>
             <span className="text-slate-400 flex items-center gap-1"><Clock size={14} /> {post.readTime}</span>
           </div>
           <h1 className="text-4xl md:text-5xl lg:text-6xl font-extrabold text-slate-900 tracking-tight mb-8 leading-tight">{post.title}</h1>
@@ -66,7 +66,7 @@ const BlogDetailsPage = ({ post, relatedPosts = [] }) => {
                 <div className="space-y-3">
                   {post.faq.map((item, i) => (
                     <details key={i} className="group rounded-2xl border border-slate-200 bg-slate-50 p-5">
-                      <summary className="cursor-pointer list-none font-semibold text-slate-900 group-open:text-[#7C3AED]">
+                      <summary className="cursor-pointer list-none font-semibold text-slate-900 group-open:text-[#D62828]">
                         {item.q}
                       </summary>
                       <p className="mt-3 text-slate-600 leading-relaxed">{item.a}</p>
@@ -81,7 +81,7 @@ const BlogDetailsPage = ({ post, relatedPosts = [] }) => {
               <h3 className="text-sm font-bold text-slate-900 uppercase tracking-wider mb-4">Share this article</h3>
               <div className="flex gap-2">
                 {[Facebook, Twitter, Linkedin, LinkIcon].map((Icon, i) => (
-                  <button key={i} className="w-10 h-10 flex items-center justify-center rounded-full bg-slate-50 text-slate-500 hover:bg-[#7C3AED] hover:text-white transition-all">
+                  <button key={i} className="w-10 h-10 flex items-center justify-center rounded-full bg-slate-50 text-slate-500 hover:bg-[#D62828] hover:text-white transition-all">
                     <Icon size={18} />
                   </button>
                 ))}
@@ -97,7 +97,7 @@ const BlogDetailsPage = ({ post, relatedPosts = [] }) => {
                 <Image src={post.author.image} alt={post.author.name} width={64} height={64} className="rounded-full border-2 border-white shadow-md" />
                 <div>
                   <h3 className="text-lg font-bold text-slate-900">{post.author.name}</h3>
-                  <p className="text-[#7C3AED] text-sm font-medium">{post.author.role}</p>
+                  <p className="text-[#D62828] text-sm font-medium">{post.author.role}</p>
                 </div>
               </div>
               <p className="text-slate-500 text-sm leading-relaxed">{post.author.bio}</p>
@@ -114,8 +114,8 @@ const BlogDetailsPage = ({ post, relatedPosts = [] }) => {
                         <Image src={related.image} alt={related.title} fill className="object-cover transition-transform duration-300 group-hover:scale-105" />
                       </div>
                       <div>
-                        <span className="text-[#7C3AED] text-xs font-bold uppercase tracking-wider block mb-1">{related.category}</span>
-                        <h4 className="text-base font-bold text-slate-900 leading-snug group-hover:text-[#7C3AED] transition-colors line-clamp-2">
+                        <span className="text-[#D62828] text-xs font-bold uppercase tracking-wider block mb-1">{related.category}</span>
+                        <h4 className="text-base font-bold text-slate-900 leading-snug group-hover:text-[#D62828] transition-colors line-clamp-2">
                           {related.title}
                         </h4>
                         <span className="text-slate-400 text-xs mt-2 block">{related.date}</span>

@@ -78,12 +78,12 @@ export default async function CaseStudyPage({ params }) {
         ]}
       />
       <div className="mx-auto max-w-5xl px-4 sm:px-6">
-        <Link href="/portfolio" className="inline-flex items-center gap-2 text-sm font-semibold text-[#7C3AED] hover:underline">
+        <Link href="/portfolio" className="inline-flex items-center gap-2 text-sm font-semibold text-[#D62828] hover:underline">
           <ArrowLeft size={16} /> All projects
         </Link>
 
         <header className="mt-6">
-          <span className="rounded-full bg-[#7C3AED]/10 px-3 py-1 text-xs font-bold uppercase tracking-widest text-[#7C3AED]">
+          <span className="rounded-full bg-[#D62828]/10 px-3 py-1 text-xs font-bold uppercase tracking-widest text-[#D62828]">
             {project.category} case study
           </span>
           <h1 className="mt-4 text-3xl font-bold tracking-tight text-slate-900 md:text-5xl">{project.title}</h1>
@@ -109,7 +109,7 @@ export default async function CaseStudyPage({ params }) {
                   href={project.link}
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="inline-flex items-center gap-2 rounded-xl bg-[#7C3AED] px-5 py-3 text-sm font-bold text-white hover:bg-[#6D28D9]"
+                  className="inline-flex items-center gap-2 rounded-xl bg-[#D62828] px-5 py-3 text-sm font-bold text-white hover:bg-[#A51C1C]"
                 >
                   Visit live project <ArrowUpRight size={16} />
                 </a>
@@ -170,7 +170,7 @@ export default async function CaseStudyPage({ params }) {
             <Section title="Tech stack">
               <div className="flex flex-wrap gap-2">
                 {project.technologies.map((t) => (
-                  <span key={t} className="rounded-full border border-[#7C3AED]/20 bg-[#7C3AED]/5 px-3 py-1 text-sm font-medium text-[#6D28D9]">
+                  <span key={t} className="rounded-full border border-[#D62828]/20 bg-[#D62828]/5 px-3 py-1 text-sm font-medium text-[#A51C1C]">
                     {t}
                   </span>
                 ))}
@@ -184,7 +184,7 @@ export default async function CaseStudyPage({ params }) {
           <p className="mt-3 text-slate-300">Tell us what you need — we reply within 24 hours with a clear, fixed quote.</p>
           <Link
             href="/contact"
-            className="mt-6 inline-flex items-center gap-2 rounded-xl bg-[#7C3AED] px-6 py-3 font-bold text-white hover:bg-[#6D28D9]"
+            className="mt-6 inline-flex items-center gap-2 rounded-xl bg-[#D62828] px-6 py-3 font-bold text-white hover:bg-[#A51C1C]"
           >
             Get a free quote <ArrowUpRight size={16} />
           </Link>

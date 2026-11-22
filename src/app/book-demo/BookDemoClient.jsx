@@ -71,7 +71,7 @@ const ConsultationForm = () => {
   return (
     <section className="py-16 bg-slate-50 px-4">
       <div className="max-w-4xl mx-auto text-center mb-10">
-        <span className="inline-block py-1 px-3 rounded-full bg-[#7C3AED]/10 text-[#7C3AED] text-sm font-semibold mb-4">
+        <span className="inline-block py-1 px-3 rounded-full bg-[#D62828]/10 text-[#D62828] text-sm font-semibold mb-4">
           Get Started
         </span>
         <h1 className="text-3xl md:text-4xl font-bold text-slate-900 mb-4">
@@ -118,7 +118,7 @@ const ConsultationForm = () => {
                 value={formData.fullName}
                 onChange={handleChange}
                 placeholder="Chandan Bhardwaj"
-                className="w-full px-4 py-3 rounded-lg bg-slate-50 border border-slate-200 focus:bg-white focus:ring-2 focus:ring-[#7C3AED] focus:border-transparent outline-none transition-all"
+                className="w-full px-4 py-3 rounded-lg bg-slate-50 border border-slate-200 focus:bg-white focus:ring-2 focus:ring-[#D62828] focus:border-transparent outline-none transition-all"
               />
             </div>
 
@@ -139,7 +139,7 @@ const ConsultationForm = () => {
                 value={formData.email}
                 onChange={handleChange}
                 placeholder="techbytexsoftware@gmail.com"
-                className="w-full px-4 py-3 rounded-lg bg-slate-50 border border-slate-200 focus:bg-white focus:ring-2 focus:ring-[#7C3AED] focus:border-transparent outline-none transition-all"
+                className="w-full px-4 py-3 rounded-lg bg-slate-50 border border-slate-200 focus:bg-white focus:ring-2 focus:ring-[#D62828] focus:border-transparent outline-none transition-all"
               />
             </div>
 
@@ -158,7 +158,7 @@ const ConsultationForm = () => {
                 value={formData.number}
                 onChange={handleChange}
                 placeholder="e.g. +91 88XXXXXXXX"
-                className="w-full px-4 py-3 rounded-lg bg-slate-50 border border-slate-200 focus:bg-white focus:ring-2 focus:ring-[#7C3AED] focus:border-transparent outline-none transition-all"
+                className="w-full px-4 py-3 rounded-lg bg-slate-50 border border-slate-200 focus:bg-white focus:ring-2 focus:ring-[#D62828] focus:border-transparent outline-none transition-all"
               />
             </div>
 
@@ -176,7 +176,7 @@ const ConsultationForm = () => {
                 required
                 value={formData.serviceType}
                 onChange={handleChange}
-                className="w-full px-4 py-3 rounded-lg bg-slate-50 border border-slate-200 focus:bg-white focus:ring-2 focus:ring-[#7C3AED] focus:border-transparent outline-none transition-all text-slate-600"
+                className="w-full px-4 py-3 rounded-lg bg-slate-50 border border-slate-200 focus:bg-white focus:ring-2 focus:ring-[#D62828] focus:border-transparent outline-none transition-all text-slate-600"
               >
                 <option value="" disabled>
                   Select a service...
@@ -204,7 +204,7 @@ const ConsultationForm = () => {
                 value={formData.message}
                 onChange={handleChange}
                 placeholder="Briefly describe your project needs and list a few times that work best for you..."
-                className="w-full px-4 py-3 rounded-lg bg-slate-50 border border-slate-200 focus:bg-white focus:ring-2 focus:ring-[#7C3AED] focus:border-transparent outline-none transition-all resize-none"
+                className="w-full px-4 py-3 rounded-lg bg-slate-50 border border-slate-200 focus:bg-white focus:ring-2 focus:ring-[#D62828] focus:border-transparent outline-none transition-all resize-none"
               ></textarea>
             </div>
 
@@ -212,7 +212,7 @@ const ConsultationForm = () => {
             <button
               type="submit"
               disabled={isSubmitting}
-              className="w-full bg-[#7C3AED] hover:bg-[#6D28D9] text-white font-bold py-4 px-6 rounded-xl transition-all transform hover:scale-[1.01] active:scale-[0.99] disabled:opacity-70 disabled:cursor-not-allowed flex items-center justify-center gap-2"
+              className="w-full bg-[#D62828] hover:bg-[#A51C1C] text-white font-bold py-4 px-6 rounded-xl transition-all transform hover:scale-[1.01] active:scale-[0.99] disabled:opacity-70 disabled:cursor-not-allowed flex items-center justify-center gap-2"
             >
               {isSubmitting ? (
                 <>

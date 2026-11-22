@@ -2,7 +2,7 @@
 // with a badge in the middle — a technology name (C++, JS, AWS…) or a service
 // icon — so the same character works for the background and the service cards.
 
-export const BRAND = "#7C3AED";
+export const BRAND = "#D62828";
 
 // Technologies that play in the background: badge text + shirt / text colours.
 export const TECH = {
@@ -105,7 +105,7 @@ export function RocketToy({ size = 70 }) {
   return (
     <svg width={size} height={size} viewBox="0 0 100 100" aria-hidden="true">
       <path d="M50 6c16 12 22 32 18 56H32C28 38 34 18 50 6z" fill="#F8FAFC" stroke="#CBD5E1" strokeWidth="2" />
-      <circle cx="50" cy="36" r="9" fill="#C4B5FD" stroke={BRAND} strokeWidth="3" />
+      <circle cx="50" cy="36" r="9" fill="#F5A9A3" stroke={BRAND} strokeWidth="3" />
       <path d="M32 50 18 70l16-4zM68 50l14 20-16-4z" fill={BRAND} />
       <path d="M40 62h20l-4 12h-12z" fill="#94A3B8" />
       <path d="M44 74h12l-6 18z" fill="#F59E0B" />

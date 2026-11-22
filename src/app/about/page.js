@@ -1,8 +1,6 @@
 import JsonLd from "../components/JsonLd";
 import { team } from "../data/team";
 import { services } from "../data/services";
-import { cities } from "../data/cities";
-import { getVisiblePortfolio } from "../lib/portfolio";
 import {
   absoluteUrl,
   breadcrumbSchema,
@@ -13,7 +11,7 @@ import {
   SITE_URL,
 } from "../lib/seo";
 import { aboutFaqs } from "../data/aboutFaqs";
-import AboutPageClient from "./AboutPageClient";
+import AboutRedesign from "./AboutRedesign";
 
 export const metadata = createMetadata({
   title: "About Us — Website & App Development Company in Chhattisgarh",
@@ -35,19 +33,7 @@ export const metadata = createMetadata({
   ],
 });
 
-// Re-reads the portfolio (project count, clients, tech stack) at most every 5 minutes.
-export const revalidate = 300;
-
-export default async function AboutPage() {
-  const portfolio = await getVisiblePortfolio();
-
-  const projects = portfolio.map((p) => ({
-    title: p.title,
-    category: p.category,
-    clientType: p.clientType,
-    technologies: p.technologies || [],
-  }));
-
+export default function AboutPage() {
   const teamSchema = team.map((member) => ({
     "@context": "https://schema.org",
     "@type": "Person",
@@ -91,12 +77,7 @@ export default async function AboutPage() {
           ...teamSchema,
         ]}
       />
-      <AboutPageClient
-        projects={projects}
-        services={services.map(({ slug, title, shortDesc }) => ({ slug, title, shortDesc }))}
-        cities={cities.map(({ slug, name }) => ({ slug, name }))}
-        team={team}
-      />
+      <AboutRedesign team={team} faqs={aboutFaqs} />
     </>
   );
 }

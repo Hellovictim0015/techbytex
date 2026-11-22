@@ -1,7 +1,7 @@
 export const contactFaqs = [
   {
     q: "How much does a custom website cost?",
-    a: "Our custom website packages start from $1,500, but the final price depends on the complexity, features, and number of pages required. We provide a detailed quote after our initial consultation.",
+    a: "A business website typically starts around ₹15,000–₹40,000; the final price depends on the features and number of pages required. We provide a detailed quote after our initial consultation.",
   },
   {
     q: "How long does it take to complete a project?",

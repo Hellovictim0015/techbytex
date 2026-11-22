@@ -139,7 +139,7 @@ const termsSections = [
         <ul className="list-none pl-0 space-y-3 mt-4">
           <li className="flex items-center gap-3">
             <span className="font-bold text-slate-900">By email:</span> 
-            <a href="mailto:legal@techbytex.in" className="text-[#7C3AED] hover:underline">legal@techbytex.in</a>
+            <a href="mailto:legal@techbytex.in" className="text-[#D62828] hover:underline">legal@techbytex.in</a>
           </li>
         </ul>
       </>
@@ -154,13 +154,13 @@ const TermsOfServicePage = () => {
       {/* --- Header Section --- */}
       <section className="relative pt-32 pb-20 px-6 bg-slate-50 border-b border-slate-100 overflow-hidden">
          {/* Decorative Background */}
-         <div className="absolute top-0 right-0 w-[500px] h-[500px] bg-[#7C3AED]/5 rounded-full blur-[100px] translate-x-1/2 -translate-y-1/2 pointer-events-none" />
+         <div className="absolute top-0 right-0 w-[500px] h-[500px] bg-[#D62828]/5 rounded-full blur-[100px] translate-x-1/2 -translate-y-1/2 pointer-events-none" />
         
         <div className="max-w-4xl mx-auto text-center relative z-10">
           <motion.div
             initial={{ opacity: 0, y: 10 }}
             animate={{ opacity: 1, y: 0 }}
-            className="inline-flex items-center gap-2 py-1.5 px-4 rounded-full bg-[#7C3AED]/10 text-[#7C3AED] text-xs font-bold tracking-widest uppercase mb-6"
+            className="inline-flex items-center gap-2 py-1.5 px-4 rounded-full bg-[#D62828]/10 text-[#D62828] text-xs font-bold tracking-widest uppercase mb-6"
           >
             <Scale size={14} /> Legal Document
           </motion.div>
@@ -200,9 +200,9 @@ const TermsOfServicePage = () => {
                   <li key={section.id}>
                     <a 
                       href={`#${section.id}`}
-                      className="flex items-center gap-3 px-3 py-2 rounded-lg text-sm font-medium text-slate-600 hover:text-[#7C3AED] hover:bg-[#7C3AED]/5 transition-all group"
+                      className="flex items-center gap-3 px-3 py-2 rounded-lg text-sm font-medium text-slate-600 hover:text-[#D62828] hover:bg-[#D62828]/5 transition-all group"
                     >
-                      <span className="text-slate-400 group-hover:text-[#7C3AED] transition-colors">
+                      <span className="text-slate-400 group-hover:text-[#D62828] transition-colors">
                         {section.icon}
                       </span>
                       {section.title}
@@ -211,7 +211,7 @@ const TermsOfServicePage = () => {
                 ))}
               </ul>
               <div className="mt-8 pt-6 border-t border-slate-200">
-                <Link href="/contact" className="flex items-center gap-2 text-sm font-bold text-[#7C3AED] hover:gap-3 transition-all">
+                <Link href="/contact" className="flex items-center gap-2 text-sm font-bold text-[#D62828] hover:gap-3 transition-all">
                   Have questions? <ArrowRight size={16} />
                 </Link>
               </div>
@@ -233,7 +233,7 @@ const TermsOfServicePage = () => {
                   className="scroll-mt-32" 
                 >
                   <div className="flex items-center gap-3 mb-6 pb-3 border-b border-slate-100">
-                    <div className="w-10 h-10 rounded-full bg-[#7C3AED]/10 flex items-center justify-center text-[#7C3AED]">
+                    <div className="w-10 h-10 rounded-full bg-[#D62828]/10 flex items-center justify-center text-[#D62828]">
                         {section.icon}
                     </div>
                     <h2 className="text-2xl font-bold text-slate-900">
@@ -251,7 +251,7 @@ const TermsOfServicePage = () => {
             {/* Bottom CTA */}
             <div className="mt-16 p-8 bg-slate-50 rounded-2xl border border-slate-100 text-center">
                 <p className="text-slate-600 mb-4 font-medium">Not sure about something in these terms?</p>
-                <Link href="/contact" className="inline-flex px-6 py-3 bg-[#7C3AED] hover:bg-[#6D28D9] text-white rounded-full font-bold transition-all shadow-lg shadow-violet-200/50">
+                <Link href="/contact" className="inline-flex px-6 py-3 bg-[#D62828] hover:bg-[#A51C1C] text-white rounded-full font-bold transition-all shadow-lg shadow-red-200/50">
                     Contact Our Legal Team
                 </Link>
             </div>

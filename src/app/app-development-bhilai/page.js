@@ -97,9 +97,9 @@ export default function AppDevelopmentBhilaiPage() {
 
       {/* Hero */}
       <section className="relative py-20 lg:py-28 px-6 mt-16 lg:mt-0 overflow-hidden">
-        <div className="absolute top-0 right-0 w-[600px] h-[600px] bg-[#7C3AED]/5 rounded-full blur-[120px] translate-x-1/2 -translate-y-1/2 pointer-events-none" />
+        <div className="absolute top-0 right-0 w-[600px] h-[600px] bg-[#D62828]/5 rounded-full blur-[120px] translate-x-1/2 -translate-y-1/2 pointer-events-none" />
         <div className="max-w-5xl mx-auto relative z-10">
-          <div className="inline-flex items-center gap-2 py-1.5 px-4 rounded-full bg-[#7C3AED]/10 text-[#7C3AED] text-xs font-bold tracking-widest uppercase mb-6">
+          <div className="inline-flex items-center gap-2 py-1.5 px-4 rounded-full bg-[#D62828]/10 text-[#D62828] text-xs font-bold tracking-widest uppercase mb-6">
             <MapPin size={14} /> Steel city of Chhattisgarh
           </div>
           <h1 className="text-3xl md:text-5xl font-extrabold text-slate-900 tracking-tight mb-6 leading-tight">
@@ -107,13 +107,13 @@ export default function AppDevelopmentBhilaiPage() {
           </h1>
           <p className="text-lg md:text-xl text-slate-500 leading-relaxed max-w-3xl mb-8">
             TechByteX builds React Native Android and iOS apps for Bhilai businesses — from steel-ancillary contractors who need field-service apps to retail brands that need loyalty and ordering apps. Need a website instead? See our{" "}
-            <Link href="/web-development-bhilai" className="text-[#7C3AED] font-semibold underline">
+            <Link href="/web-development-bhilai" className="text-[#D62828] font-semibold underline">
               Website Development in Bhilai
             </Link>{" "}
             page.
           </p>
           <div className="flex flex-col sm:flex-row gap-4">
-            <Link href="/contact" className="px-8 py-4 bg-[#7C3AED] hover:bg-[#6D28D9] text-white rounded-xl font-bold shadow-lg shadow-violet-200 transition-all text-center">
+            <Link href="/contact" className="px-8 py-4 bg-[#D62828] hover:bg-[#A51C1C] text-white rounded-xl font-bold shadow-lg shadow-red-200 transition-all text-center">
               Get a Free Quote
             </Link>
             <a href="tel:+918827219873" className="px-8 py-4 bg-white border border-slate-200 text-slate-700 hover:border-slate-300 rounded-xl font-semibold transition-all flex items-center justify-center gap-2">
@@ -144,7 +144,7 @@ export default function AppDevelopmentBhilaiPage() {
           <div className="grid md:grid-cols-2 gap-6">
             {whyUs.map((item, i) => (
               <div key={i} className="flex items-start gap-3 bg-white p-5 rounded-xl border border-slate-100 shadow-sm">
-                <CheckCircle2 size={20} className="text-[#7C3AED] shrink-0 mt-0.5" />
+                <CheckCircle2 size={20} className="text-[#D62828] shrink-0 mt-0.5" />
                 <span className="text-slate-700">{item}</span>
               </div>
             ))}
@@ -173,32 +173,32 @@ export default function AppDevelopmentBhilaiPage() {
           <h2 className="text-3xl font-bold text-slate-900 mb-10 text-center">What&apos;s Included</h2>
           <div className="grid md:grid-cols-3 gap-8">
             <div className="bg-white p-8 rounded-2xl border border-slate-100 shadow-sm">
-              <Smartphone className="text-[#7C3AED] mb-4" size={28} />
+              <Smartphone className="text-[#D62828] mb-4" size={28} />
               <h3 className="font-bold text-slate-900 mb-2">Android & iOS, One Codebase</h3>
               <p className="text-slate-500 text-sm">React Native lets us ship to both platforms without doubling your budget or timeline.</p>
             </div>
             <div className="bg-white p-8 rounded-2xl border border-slate-100 shadow-sm">
-              <Zap className="text-[#7C3AED] mb-4" size={28} />
+              <Zap className="text-[#D62828] mb-4" size={28} />
               <h3 className="font-bold text-slate-900 mb-2">Real-Device Performance Testing</h3>
               <p className="text-slate-500 text-sm">We test on actual Android and iOS devices, not just simulators, before launch.</p>
             </div>
             <div className="bg-white p-8 rounded-2xl border border-slate-100 shadow-sm">
-              <ShieldCheck className="text-[#7C3AED] mb-4" size={28} />
+              <ShieldCheck className="text-[#D62828] mb-4" size={28} />
               <h3 className="font-bold text-slate-900 mb-2">Secure by Default</h3>
               <p className="text-slate-500 text-sm">Secure authentication, encrypted data handling, and API best practices built in.</p>
             </div>
             <div className="bg-white p-8 rounded-2xl border border-slate-100 shadow-sm">
-              <Apple className="text-[#7C3AED] mb-4" size={28} />
+              <Apple className="text-[#D62828] mb-4" size={28} />
               <h3 className="font-bold text-slate-900 mb-2">Store Submission Handled</h3>
               <p className="text-slate-500 text-sm">We manage Play Store and App Store listings, assets, and compliance for you.</p>
             </div>
             <div className="bg-white p-8 rounded-2xl border border-slate-100 shadow-sm">
-              <CheckCircle2 className="text-[#7C3AED] mb-4" size={28} />
+              <CheckCircle2 className="text-[#D62828] mb-4" size={28} />
               <h3 className="font-bold text-slate-900 mb-2">Push Notifications & Payments</h3>
               <p className="text-slate-500 text-sm">Engagement and monetization features integrated where your app needs them.</p>
             </div>
             <div className="bg-white p-8 rounded-2xl border border-slate-100 shadow-sm">
-              <MessageSquareText className="text-[#7C3AED] mb-4" size={28} />
+              <MessageSquareText className="text-[#D62828] mb-4" size={28} />
               <h3 className="font-bold text-slate-900 mb-2">Direct Team Access</h3>
               <p className="text-slate-500 text-sm">Talk to the developers building your app directly over WhatsApp or call — no account managers in between.</p>
             </div>
@@ -216,10 +216,10 @@ export default function AppDevelopmentBhilaiPage() {
         </p>
         <div className="space-y-4">
           {faqs.map((faq, i) => (
-            <details key={i} className="group border border-slate-200 rounded-2xl p-6 open:bg-[#7C3AED]/5 open:border-[#7C3AED]">
+            <details key={i} className="group border border-slate-200 rounded-2xl p-6 open:bg-[#D62828]/5 open:border-[#D62828]">
               <summary className="font-bold text-lg text-slate-900 cursor-pointer list-none flex items-center justify-between gap-4">
                 {faq.q}
-                <span className="text-[#7C3AED] group-open:rotate-45 transition-transform text-2xl leading-none">+</span>
+                <span className="text-[#D62828] group-open:rotate-45 transition-transform text-2xl leading-none">+</span>
               </summary>
               <p className="text-slate-600 leading-relaxed mt-4">{faq.a}</p>
             </details>
@@ -229,7 +229,7 @@ export default function AppDevelopmentBhilaiPage() {
 
       {/* CTA */}
       <section className="pb-24 px-6">
-        <div className="max-w-5xl mx-auto bg-[#7C3AED] rounded-[2.5rem] p-12 md:p-16 text-center text-white relative overflow-hidden">
+        <div className="max-w-5xl mx-auto bg-[#D62828] rounded-[2.5rem] p-12 md:p-16 text-center text-white relative overflow-hidden">
           <div className="absolute top-0 left-0 w-64 h-64 bg-white/10 rounded-full blur-3xl -translate-x-1/2 -translate-y-1/2" />
           <div className="absolute bottom-0 right-0 w-64 h-64 bg-white/10 rounded-full blur-3xl translate-x-1/2 translate-y-1/2" />
           <div className="relative z-10">
@@ -238,14 +238,14 @@ export default function AppDevelopmentBhilaiPage() {
               Get a free consultation and a clear, fixed quote — no obligation.
             </p>
             <div className="flex flex-col sm:flex-row gap-4 justify-center">
-              <Link href="/contact" className="px-8 py-4 bg-white text-[#7C3AED] rounded-full font-bold hover:bg-slate-100 transition-all shadow-lg">
+              <Link href="/contact" className="px-8 py-4 bg-white text-[#D62828] rounded-full font-bold hover:bg-slate-100 transition-all shadow-lg">
                 Start a Project
               </Link>
               <a
                 href="https://wa.me/918827219873"
                 target="_blank"
                 rel="noopener noreferrer"
-                className="px-8 py-4 bg-[#7C3AED] border border-white/30 text-white rounded-full font-bold hover:bg-white/10 transition-all flex items-center justify-center gap-2"
+                className="px-8 py-4 bg-[#D62828] border border-white/30 text-white rounded-full font-bold hover:bg-white/10 transition-all flex items-center justify-center gap-2"
               >
                 <MessageSquareText size={18} /> WhatsApp Us
               </a>

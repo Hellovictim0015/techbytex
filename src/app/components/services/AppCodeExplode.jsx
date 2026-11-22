@@ -20,7 +20,7 @@ const CHIPS = [
 ];
 
 const TONES = {
-  violet: "bg-violet-600 text-white shadow-violet-500/40",
+  violet: "bg-red-600 text-white shadow-red-500/40",
   pink: "bg-pink-500 text-white shadow-pink-500/40",
   sky: "bg-sky-500 text-white shadow-sky-500/40",
   amber: "bg-amber-400 text-slate-900 shadow-amber-400/40",
@@ -56,7 +56,7 @@ function Step({ step, index, progress }) {
   const x = useTransform(progress, [start - 0.05, start + 0.05], [-8, 0]);
   return (
     <motion.li style={{ opacity, x }} className="flex gap-4">
-      <span className="mt-1 flex h-8 w-8 shrink-0 items-center justify-center rounded-full bg-[#7C3AED] text-sm font-bold text-white">
+      <span className="mt-1 flex h-8 w-8 shrink-0 items-center justify-center rounded-full bg-[#D62828] text-sm font-bold text-white">
         {index + 1}
       </span>
       <div>
@@ -93,14 +93,14 @@ export default function AppCodeExplode() {
   return (
     <section ref={ref} className={reduce ? "relative" : "relative h-[260vh]"} aria-label="How we build apps">
       <div className={`${reduce ? "" : "sticky top-0 h-screen"} overflow-hidden`}>
-        <div className="absolute inset-0 bg-gradient-to-b from-white via-violet-50/60 to-white" />
+        <div className="absolute inset-0 bg-gradient-to-b from-white via-red-50/60 to-white" />
         <div className="relative mx-auto grid h-full max-w-7xl content-center items-center gap-4 px-6 pt-20 pb-6 lg:grid-cols-[1fr_1.4fr] lg:gap-10 lg:pt-24 lg:pb-10">
           <div className="relative z-20 max-w-md">
-            <span className="inline-block rounded-full bg-[#7C3AED]/10 px-4 py-1.5 text-xs font-bold uppercase tracking-widest text-[#7C3AED]">
+            <span className="inline-block rounded-full bg-[#D62828]/10 px-4 py-1.5 text-xs font-bold uppercase tracking-widest text-[#D62828]">
               Scroll to see inside
             </span>
             <h2 className="mt-4 text-2xl font-extrabold leading-tight text-slate-900 md:text-5xl lg:mt-5">
-              Every app is <span className="text-[#7C3AED]">thousands of lines</span> of careful code
+              Every app is <span className="text-[#D62828]">thousands of lines</span> of careful code
             </h2>
             <ol className="mt-8 hidden space-y-5 md:block">
               {STEPS.map((s, i) => (
@@ -108,7 +108,7 @@ export default function AppCodeExplode() {
               ))}
             </ol>
             <div className="mt-8 h-1.5 w-full overflow-hidden rounded-full bg-slate-200">
-              <motion.div style={{ width: progressWidth }} className="h-full rounded-full bg-[#7C3AED]" />
+              <motion.div style={{ width: progressWidth }} className="h-full rounded-full bg-[#D62828]" />
             </div>
           </div>
 
@@ -119,19 +119,19 @@ export default function AppCodeExplode() {
 
             <motion.div
               style={{ scale: phoneScale, rotateY: phoneTilt }}
-              className="relative z-10 h-[420px] w-[210px] rounded-[2.4rem] border-[8px] border-slate-900 bg-slate-900 shadow-2xl shadow-violet-500/30 sm:h-[480px] sm:w-[240px]"
+              className="relative z-10 h-[420px] w-[210px] rounded-[2.4rem] border-[8px] border-slate-900 bg-slate-900 shadow-2xl shadow-red-500/30 sm:h-[480px] sm:w-[240px]"
             >
               <div className="absolute left-1/2 top-2 z-20 h-5 w-20 -translate-x-1/2 rounded-full bg-slate-900" />
-              <div className="relative h-full w-full overflow-hidden rounded-[1.9rem] bg-gradient-to-b from-violet-50 to-white">
+              <div className="relative h-full w-full overflow-hidden rounded-[1.9rem] bg-gradient-to-b from-red-50 to-white">
                 <motion.div
                   style={{ opacity: screenGlow }}
-                  className="absolute inset-0 bg-[#7C3AED]/10"
+                  className="absolute inset-0 bg-[#D62828]/10"
                 />
                 <motion.div style={{ y: layerHeader }} className="relative mx-3 mt-9 flex items-center justify-between rounded-xl bg-white px-3 py-2 shadow">
-                  <span className="h-2.5 w-16 rounded-full bg-violet-600" />
-                  <span className="h-6 w-6 rounded-full bg-[#7C3AED]/30" />
+                  <span className="h-2.5 w-16 rounded-full bg-red-600" />
+                  <span className="h-6 w-6 rounded-full bg-[#D62828]/30" />
                 </motion.div>
-                <motion.div style={{ y: layerCard }} className="relative mx-3 mt-4 rounded-2xl bg-[#7C3AED] p-4 shadow-lg">
+                <motion.div style={{ y: layerCard }} className="relative mx-3 mt-4 rounded-2xl bg-[#D62828] p-4 shadow-lg">
                   <span className="block h-2.5 w-20 rounded-full bg-white/80" />
                   <span className="mt-2 block h-2 w-28 rounded-full bg-white/50" />
                   <span className="mt-6 block h-7 w-24 rounded-lg bg-white/90" />

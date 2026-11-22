@@ -2,6 +2,7 @@ import JsonLd from "../components/JsonLd";
 import { contactFaqs } from "../data/contactFaqs";
 import { breadcrumbSchema, createMetadata, faqPageSchema, SITE_URL } from "../lib/seo";
 import ContactPageClient from "./ContactPageClient";
+import { HomeFaq } from "../components/home/FounderFaq";
 
 export const metadata = createMetadata({
   title: "Contact Us — Get a Free Quote for Your Website or App",
@@ -57,6 +58,7 @@ export default function ContactPage() {
     <>
       <JsonLd data={[breadcrumbSchema([{ name: "Home", path: "/" }, { name: "Contact", path: "/contact" }]), contactSchema, faqPageSchema(contactFaqs)]} />
       <ContactPageClient />
+      <HomeFaq faqs={contactFaqs} />
     </>
   );
 }
