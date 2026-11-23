@@ -26,7 +26,8 @@ export async function generateMetadata({ params }) {
   const summary = project.description || project.caseStudy?.problem || project.subtitle || "";
   return createMetadata({
     title: project.seoHeading || `${project.title} — ${project.category || "Project"} Case Study`,
-    description: summary.slice(0, 158) || `${project.title}: a ${(project.category || "project").toLowerCase()} built by ${SITE_NAME}.`,
+    // createMetadata shortens it at a word boundary.
+    description: summary || `${project.title}: a ${(project.category || "project").toLowerCase()} built by ${SITE_NAME}.`,
     path: `/portfolio/${project.slug}`,
     image: imageUrl(project.image),
   });

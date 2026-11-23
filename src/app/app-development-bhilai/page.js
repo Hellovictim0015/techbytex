@@ -21,7 +21,7 @@ import {
 export const metadata = createMetadata({
   title: "App Development Company in Bhilai, Chhattisgarh",
   description:
-    "TechByteX builds React Native Android and iOS apps for Bhilai businesses — steel-ancillary field service apps, retail and loyalty apps, healthcare booking apps, and delivery apps. Free quote.",
+    "Android and iOS apps for Bhilai businesses — field service, retail and loyalty, healthcare booking and delivery apps, built with React Native. Free quote.",
   path: "/app-development-bhilai",
   keywords: [
     "app development Bhilai",

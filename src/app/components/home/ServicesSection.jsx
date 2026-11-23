@@ -39,7 +39,7 @@ export default function ServicesSection() {
           <div style={{ display: "flex", flexDirection: "column", gap: 16 }}>
             <span className="tx-eyebrow">What we do</span>
             <h2 className="tx-h2">
-              Seven services.
+              Seven services.{" "}
               <br />
               One team. <span style={{ color: "var(--tx-accent)" }}>Zero confusion.</span>
             </h2>

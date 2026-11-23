@@ -9,18 +9,27 @@ import BlogDetailsClient from "./BlogDetailsClient";
 // are cached, refreshing every 5 minutes (or immediately on publish).
 export const revalidate = 300;
 
-async function getPost(id) {
-  const posts = await getAllBlogPosts();
-  return posts.find((post) => post.slug === decodeURIComponent(id));
-}
-
 export function generateStaticParams() {
   return blogPosts.map((post) => ({ id: post.slug }));
 }
 
+const stripBrand = (t) => String(t || "").replace(/\s*\|\s*TechByteX\s*$/i, "").trim();
+
+// The post's meta title, unless another post already uses the same one — then
+// its own headline, so no two pages compete with an identical <title>.
+function uniqueTitle(post, posts) {
+  const meta = stripBrand(post.metaTitle);
+  if (!meta) return stripBrand(post.title);
+  const clash = posts.some(
+    (p) => p.slug !== post.slug && [stripBrand(p.metaTitle), stripBrand(p.title)].some((t) => t.toLowerCase() === meta.toLowerCase())
+  );
+  return clash ? stripBrand(post.title) : meta;
+}
+
 export async function generateMetadata({ params }) {
   const { id } = await params;
-  const post = await getPost(id);
+  const posts = await getAllBlogPosts();
+  const post = posts.find((p) => p.slug === decodeURIComponent(id));
   if (!post) {
     return createMetadata({
       title: "Article Not Found",
@@ -32,7 +41,7 @@ export async function generateMetadata({ params }) {
   return {
     ...createMetadata({
       // createMetadata appends "| TechByteX" itself.
-      title: (post.metaTitle || post.title).replace(/\s*\|\s*TechByteX\s*$/i, ""),
+      title: uniqueTitle(post, posts),
       description: post.metaDescription || post.excerpt,
       path: `/blog/${post.slug}`,
       image: post.image,

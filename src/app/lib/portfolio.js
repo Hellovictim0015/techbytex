@@ -28,6 +28,7 @@ function toPublicProject(row) {
       result: row.case_result,
     },
     link: row.link_url,
+    updatedAt: row.updated_at,
     videoUrl: row.video_url,
   };
 }

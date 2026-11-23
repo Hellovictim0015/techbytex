@@ -33,6 +33,18 @@ export function absoluteUrl(path = "/") {
   return `${SITE_URL}${path.startsWith("/") ? path : `/${path}`}`;
 }
 
+// Google shows ~155–160 characters. Longer text is cut at a word (or sentence)
+// boundary, never mid-word like "…The plat".
+export const MAX_DESCRIPTION = 158;
+export function clampDescription(text, max = MAX_DESCRIPTION) {
+  const clean = String(text || "").replace(/\s+/g, " ").trim();
+  if (clean.length <= max) return clean;
+  const cut = clean.slice(0, max - 1);
+  const sentence = cut.lastIndexOf(". ");
+  if (sentence > max * 0.6) return cut.slice(0, sentence + 1);
+  return `${cut.slice(0, cut.lastIndexOf(" ")).replace(/[,;:—–-]+$/, "")}…`;
+}
+
 // `keywords` is accepted for older callers but not output: Google ignores the
 // meta keywords tag.
 export function createMetadata({
@@ -46,9 +58,10 @@ export function createMetadata({
 } = {}) {
   const canonical = absoluteUrl(path);
   const fullTitle = title ? `${title} | ${SITE_NAME}` : `${SITE_NAME} | App, Website & Custom Software Development`;
-  const metaDescription =
+  const metaDescription = clampDescription(
     description ||
-    "TechByteX builds high-performance websites, mobile apps, ecommerce stores, Shopify solutions, React Native apps, Next.js platforms, and custom software.";
+      "TechByteX builds high-performance websites, mobile apps, ecommerce stores, Shopify solutions, React Native apps, Next.js platforms, and custom software."
+  );
 
   return {
     title: fullTitle,

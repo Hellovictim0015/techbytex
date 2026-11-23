@@ -5,7 +5,7 @@ import BookDemoClient from "./BookDemoClient";
 export const metadata = createMetadata({
   title: "Book a Free Software Development Consultation",
   description:
-    "Book a free consultation with TechByteX for website development, app development, ecommerce development, React Native apps, Next.js development, Shopify stores, and custom software.",
+    "Book a free call with TechByteX about your website, app, online store or custom software. We review your needs and reply with a clear plan and quote.",
   path: "/book-demo",
   keywords: ["software development consultation", "hire Next.js developer", "hire React Native developer"],
 });

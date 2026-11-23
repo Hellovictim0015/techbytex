@@ -7,7 +7,7 @@ import { HomeFaq } from "../components/home/FounderFaq";
 export const metadata = createMetadata({
   title: "Contact Us — Get a Free Quote for Your Website or App",
   description:
-    "Contact TechByteX in Dalli Rajhara, Chhattisgarh for website development, mobile apps, ecommerce, React Native, Next.js and custom software. Call or WhatsApp +91 8827219873 for a free, fixed quote.",
+    "Talk to TechByteX about your website, app or software project. Call or WhatsApp +91 8827219873 for a free, fixed quote — we reply within 24 hours.",
   path: "/contact",
   keywords: [
     "contact TechByteX",

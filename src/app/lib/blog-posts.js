@@ -57,6 +57,7 @@ export function toPublicPost(row) {
     author: AUTHOR,
     isoDate,
     date: formatDate(isoDate),
+    updatedAt: row.updated_at || row.published_at || row.created_at,
     readTime: `${Math.max(1, Math.round(words / 220))} min read`,
     featured: Boolean(row.is_featured),
     content: fixInternalLinks(row.content),

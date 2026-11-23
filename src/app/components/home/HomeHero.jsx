@@ -70,9 +70,11 @@ export default function HomeHero() {
 
         {/* Wordmark + X */}
         <div className="tx-hero-row" style={{ display: "flex", flexWrap: "wrap", alignItems: "center", justifyContent: "space-between", gap: "10px 30px" }}>
-          <h1 style={{ fontSize: "clamp(56px, 10.5vw, 170px)", lineHeight: 0.9, fontWeight: 800, letterSpacing: "-0.055em", whiteSpace: "nowrap" }}>
-            <span className="sr-only">TechByteX — website, app and custom software development company in Chhattisgarh</span>
-            <span aria-hidden="true">
+          {/* The H1 is the plain sentence; the animated letters sit beside it,
+              so search engines don't read "…ChhattisgarhTechByte". */}
+          <h1 className="sr-only">TechByteX — website, app and custom software development company in Chhattisgarh</h1>
+          <div aria-hidden="true" className="tx-display" style={{ fontSize: "clamp(56px, 10.5vw, 170px)", lineHeight: 0.9, fontWeight: 800, letterSpacing: "-0.055em", whiteSpace: "nowrap" }}>
+            <span>
               {WORD.map((ch, i) => (
                 <span
                   key={i}
@@ -84,7 +86,7 @@ export default function HomeHero() {
                 </span>
               ))}
             </span>
-          </h1>
+          </div>
 
           <div className="tx-xstage">
             <div className="tx-xring" aria-hidden="true" />
@@ -149,19 +151,24 @@ export default function HomeHero() {
         </div>
 
         <div className="tx-split" style={{ gridTemplateColumns: "1.15fr 1fr", gap: 48, paddingTop: 10 }}>
-          <h2 className="tx-in2" style={{ fontSize: "clamp(30px, 4vw, 54px)", lineHeight: 1.06, fontWeight: 800 }}>
-            We design &amp; build{" "}
-            <span style={{ display: "inline-block", height: "1.1em", overflow: "hidden", verticalAlign: "bottom", color: "var(--tx-accent)" }}>
-              <span className="tx-words" style={{ display: "flex", flexDirection: "column", lineHeight: "1.1em" }}>
-                <span>websites</span>
-                <span aria-hidden="true">mobile apps</span>
-                <span aria-hidden="true">online stores</span>
-                <span aria-hidden="true">websites</span>
+          <div>
+            {/* Readable heading for search engines and screen readers; the
+                rotating-word version below is visual only. */}
+            <h2 className="sr-only">We design &amp; build websites, mobile apps and online stores that bring your business customers.</h2>
+            <p aria-hidden="true" className="tx-in2 tx-display" style={{ fontSize: "clamp(30px, 4vw, 54px)", lineHeight: 1.06, fontWeight: 800 }}>
+              We design &amp; build{" "}
+              <span style={{ display: "inline-block", height: "1.1em", overflow: "hidden", verticalAlign: "bottom", color: "var(--tx-accent)" }}>
+                <span className="tx-words" style={{ display: "flex", flexDirection: "column", lineHeight: "1.1em" }}>
+                  <span>websites</span>
+                  <span>mobile apps</span>
+                  <span>online stores</span>
+                  <span>websites</span>
+                </span>
               </span>
-            </span>
-            <br />
-            that bring your business customers.
-          </h2>
+              <br />
+              that bring your business customers.
+            </p>
+          </div>
           <div className="tx-in4" style={{ display: "flex", flexDirection: "column", gap: 22 }}>
             <p className="tx-lead">
               Business websites, Android/iOS apps, e-commerce stores, custom software and digital marketing — designed, built,

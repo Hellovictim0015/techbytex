@@ -6,7 +6,7 @@ import { HOME_FAQS } from "./components/home/FounderFaq";
 export const metadata = createMetadata({
   title: "App Development, Website Development & Custom Software Company",
   description:
-    "TechByteX builds fast websites, ecommerce stores, Shopify solutions, React Native apps, Next.js applications, AI products, and custom software that help businesses rank and convert.",
+    "Websites, ecommerce stores, mobile apps and custom software that help businesses rank and get customers. Based in Chhattisgarh, working across India.",
   path: "/",
 });
 

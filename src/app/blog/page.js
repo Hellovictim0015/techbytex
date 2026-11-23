@@ -7,7 +7,7 @@ import BlogPageClient from "./BlogPageClient";
 export const metadata = createMetadata({
   title: "Software Development Blog",
   description:
-    "SEO guides and practical insights on app development, website development, AI development, ecommerce websites, React Native, Next.js, Shopify, and startup technology.",
+    "Practical guides on websites, apps, ecommerce, AI and SEO for Indian businesses and startups — from the TechByteX team in Chhattisgarh.",
   path: "/blog",
   keywords: ["AI development", "startup tech", "ecommerce website"],
 });

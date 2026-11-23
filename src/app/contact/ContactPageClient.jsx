@@ -121,7 +121,7 @@ const ContactPage = () => {
         <div className="tx-wrap" style={{ position: "relative", display: "flex", flexDirection: "column", gap: 26 }}>
           <TrustBadge className="tx-in1" />
           <h1 className="tx-in2" style={{ fontSize: "clamp(48px, 8.5vw, 124px)", lineHeight: 0.95, fontWeight: 800, letterSpacing: "-0.05em" }}>
-            Let’s build
+            Let’s build{" "}
             <br />
             something <span style={{ color: "var(--tx-accent)" }}>great.</span>
           </h1>

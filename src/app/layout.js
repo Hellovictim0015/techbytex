@@ -39,7 +39,7 @@ export const metadata = {
   ...createMetadata({
     title: "App, Website, Ecommerce & Custom Software Development Company",
     description:
-      "TechByteX builds SEO-ready websites, React Native apps, Next.js applications, Shopify stores, ecommerce platforms, AI products, and custom software for growing businesses.",
+      "TechByteX builds SEO-ready websites, mobile apps, ecommerce stores and custom software for growing businesses in Chhattisgarh and across India.",
     path: "/",
   }),
   metadataBase: new URL("https://www.techbytex.in"),

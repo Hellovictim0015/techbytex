@@ -15,7 +15,7 @@ import { breadcrumbSchema, createMetadata } from "../lib/seo";
 export const metadata = createMetadata({
   title: "Our Services",
   description:
-    "Website development, ecommerce, mobile apps, custom software, AI automation, UI/UX design and digital marketing from TechByteX — seven services under one roof, with fixed quotes.",
+    "Websites, ecommerce, mobile apps, custom software, AI automation, UI/UX design and digital marketing — seven services from one team, with fixed quotes.",
   path: "/services",
 });
 
@@ -150,7 +150,7 @@ function Hero() {
       <div className="tx-wrap" style={{ position: "relative", display: "flex", flexDirection: "column", alignItems: "center", textAlign: "center", gap: 26 }}>
         <TrustBadge className="tx-in1" />
         <h1 className="tx-in2" style={{ fontSize: "clamp(44px, 8vw, 116px)", lineHeight: 0.95, fontWeight: 800, letterSpacing: "-0.05em" }}>
-          Everything you need
+          Everything you need{" "}
           <br />
           to <span style={{ color: "var(--tx-accent)" }}>win online.</span>
         </h1>

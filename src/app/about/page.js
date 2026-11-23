@@ -16,7 +16,7 @@ import AboutRedesign from "./AboutRedesign";
 export const metadata = createMetadata({
   title: "About Us — Website & App Development Company in Chhattisgarh",
   description:
-    "TechByteX Software Solutions is a website, mobile app, ecommerce and custom software development company in Dalli Rajhara, Chhattisgarh, serving businesses across India. Meet the team and see how we work.",
+    "TechByteX is a website, app and custom software company in Dalli Rajhara, Chhattisgarh, serving businesses across India. Meet the team and how we work.",
   path: "/about",
   keywords: [
     "about TechByteX",
