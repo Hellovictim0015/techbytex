@@ -1,3 +1,5 @@
+import { BUSINESS_FACTS } from "../data/business";
+
 export const SITE_URL = "https://www.techbytex.in";
 export const SITE_NAME = "TechByteX";
 export const DEFAULT_OG_IMAGE = "/website-development-india-2026.jpg";
@@ -26,7 +28,12 @@ export const BUSINESS = {
     postalCode: "491228",
     addressCountry: "IN",
   },
-  sameAs: ["https://www.instagram.com/techbytexx", "https://www.linkedin.com/in/chandan-bhardwaj-5132a821a"],
+  // Profiles on Clutch / GoodFirms / DesignRush are added from data/business.js once they exist.
+  sameAs: [
+    "https://www.instagram.com/techbytexx",
+    "https://www.linkedin.com/in/chandan-bhardwaj-5132a821a",
+    ...Object.values(BUSINESS_FACTS.reviewProfiles || {}).filter(Boolean),
+  ],
 };
 
 export function absoluteUrl(path = "/") {
@@ -55,6 +62,9 @@ export function createMetadata({
   type = "website",
   publishedTime,
   modifiedTime,
+  // hreflang alternates, e.g. { "en-US": "/software-development-usa", "x-default": "/" }
+  languages,
+  locale = "en_IN",
 } = {}) {
   const canonical = absoluteUrl(path);
   const fullTitle = title ? `${title} | ${SITE_NAME}` : `${SITE_NAME} | App, Website & Custom Software Development`;
@@ -68,6 +78,9 @@ export function createMetadata({
     description: metaDescription,
     alternates: {
       canonical,
+      ...(languages
+        ? { languages: Object.fromEntries(Object.entries(languages).map(([lang, p]) => [lang, absoluteUrl(p)])) }
+        : {}),
     },
     openGraph: {
       title: fullTitle,
@@ -82,7 +95,7 @@ export function createMetadata({
           alt: `${SITE_NAME} software development company`,
         },
       ],
-      locale: "en_IN",
+      locale,
       type,
       publishedTime,
       modifiedTime,
@@ -110,7 +123,7 @@ export function organizationSchema() {
     address: BUSINESS.address,
     founder: { "@type": "Person", name: "Chandan Bhardwaj" },
     sameAs: BUSINESS.sameAs,
-    areaServed: ["India", "Chhattisgarh", "Raipur", "Bhilai", "Dalli Rajhara", "Durg"],
+    areaServed: ["India", "Chhattisgarh", "Raipur", "Bhilai", "Dalli Rajhara", "Durg", "United States", "United Kingdom", "European Union"],
     knowsAbout: targetKeywords,
   };
 }

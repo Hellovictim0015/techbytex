@@ -25,6 +25,15 @@ export const BUSINESS_FACTS = {
   udyamCategory: "Micro Enterprise",
   gemSeller: true,
   gemSellerId: "",
+
+  // Agency directory profiles (paste the full URL once a profile is live).
+  // Filled ones are added to the site's schema (sameAs) — international
+  // clients often find agencies on these sites.
+  reviewProfiles: {
+    clutch: "", // e.g. https://clutch.co/profile/techbytex
+    goodfirms: "",
+    designrush: "",
+  },
 };
 
 // Starting prices for the Services page packages, e.g. "₹14,999". The

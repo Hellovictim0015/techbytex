@@ -4,6 +4,7 @@ import { cities } from "./data/cities";
 import { services } from "./data/services";
 import { SITE_URL } from "./lib/seo";
 import { lastCommitDate, latest } from "./lib/content-dates";
+import { MARKETS } from "./data/markets";
 
 // Picks up newly published AI blog posts (refreshed every 5 minutes or on publish).
 export const revalidate = 300;
@@ -43,6 +44,12 @@ export default async function sitemap() {
       lastModified: latest(lastCommitDate([...route.files]), route.also || []),
       changeFrequency: route.changeFrequency,
       priority: route.priority,
+    })),
+    ...MARKETS.map((m) => ({
+      url: `${SITE_URL}${m.path}`,
+      lastModified: lastCommitDate([`${APP}${m.path}`, `${APP}/data/markets.js`, `${APP}/components/MarketLandingPage.jsx`]),
+      changeFrequency: "monthly",
+      priority: 0.85,
     })),
     ...services.map((service) => ({
       url: `${SITE_URL}/services/${service.slug}`,

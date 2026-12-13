@@ -75,7 +75,7 @@ const termsSections = [
     content: (
       <>
         <p>
-          The Service and its original content (excluding Content provided by users), features, and functionality are and will remain the exclusive property of TechByteX and its licensors. The Service is protected by copyright, trademark, and other laws of both [Your Country] and foreign countries. Our trademarks and trade dress may not be used in connection with any product or service without the prior written consent of TechByteX.
+          The Service and its original content (excluding Content provided by users), features, and functionality are and will remain the exclusive property of TechByteX and its licensors. The Service is protected by copyright, trademark, and other laws of India and other countries. Our trademarks and trade dress may not be used in connection with any product or service without the prior written consent of TechByteX.
         </p>
       </>
     )
@@ -121,7 +121,7 @@ const termsSections = [
     content: (
       <>
         <p>
-          These Terms shall be governed and construed in accordance with the laws of [Your State/Country], without regard to its conflict of law provisions.
+          These Terms shall be governed and construed in accordance with the laws of India, without regard to its conflict of law provisions.
         </p>
         <p>
           Our failure to enforce any right or provision of these Terms will not be considered a waiver of those rights. If any provision of these Terms is held to be invalid or unenforceable by a court, the remaining provisions of these Terms will remain in effect.
@@ -139,7 +139,7 @@ const termsSections = [
         <ul className="list-none pl-0 space-y-3 mt-4">
           <li className="flex items-center gap-3">
             <span className="font-bold text-slate-900">By email:</span> 
-            <a href="mailto:legal@techbytex.in" className="text-[#D62828] hover:underline">legal@techbytex.in</a>
+            <a href="mailto:techbytexsoftware@gmail.com" className="text-[#D62828] hover:underline">techbytexsoftware@gmail.com</a>
           </li>
         </ul>
       </>
@@ -182,7 +182,7 @@ const TermsOfServicePage = () => {
           >
             Please read these terms carefully before using our services.
             <br/>
-            Last updated: <span className="font-semibold text-slate-700">[Month Day, Year]</span>
+            Last updated: <span className="font-semibold text-slate-700">10 December 2026</span>
           </motion.p>
         </div>
       </section>

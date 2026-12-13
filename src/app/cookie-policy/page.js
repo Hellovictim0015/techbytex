@@ -134,7 +134,7 @@ const cookieSections = [
         <ul className="list-none pl-0 space-y-3 mt-4">
           <li className="flex items-center gap-3">
             <span className="font-bold text-slate-900">By email:</span> 
-            <a href="mailto:privacy@techbytex.in" className="text-[#D62828] hover:underline">privacy@techbytex.in</a>
+            <a href="mailto:techbytexsoftware@gmail.com" className="text-[#D62828] hover:underline">techbytexsoftware@gmail.com</a>
           </li>
         </ul>
       </>
@@ -177,7 +177,7 @@ const CookiePolicyPage = () => {
           >
             Information about how we use cookies on our website.
             <br/>
-            Last updated: <span className="font-semibold text-slate-700">[Month Day, Year]</span>
+            Last updated: <span className="font-semibold text-slate-700">10 December 2026</span>
           </motion.p>
         </div>
       </section>

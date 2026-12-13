@@ -38,6 +38,9 @@ const COLUMNS = [
       { label: "Durg", href: "/web-development-durg" },
       { label: "Bilaspur", href: "/web-development-bilaspur" },
       { label: "Dalli Rajhara", href: "/web-development-dalli-rajhara" },
+      { label: "USA", href: "/software-development-usa" },
+      { label: "UK", href: "/software-development-uk" },
+      { label: "Europe", href: "/software-development-europe" },
     ],
   },
 ];

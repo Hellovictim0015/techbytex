@@ -10,11 +10,13 @@ import {
   UserCheck, 
   FileText, 
   Mail,
-  ArrowRight
+  ArrowRight,
+  Globe
 } from "lucide-react";
+import { BUSINESS_FACTS } from "../data/business";
 
 // --- Policy Content Data ---
-// Customize the [Bracketed Text] with your actual details.
+// Contact details come from data/business.js.
 const policySections = [
   {
     id: "introduction",
@@ -112,8 +114,27 @@ const policySections = [
     )
   },
   {
+    id: "gdpr",
+    title: "7. Visitors and Clients in the EU and UK (GDPR)",
+    icon: <Globe size={20} />,
+    content: (
+      <>
+        <p>If you are in the European Union or the United Kingdom, the GDPR and UK GDPR give you the following, in addition to the rights above:</p>
+        <ul className="list-disc pl-6 space-y-2 mt-4">
+          <li><strong>Why we use your data (legal basis):</strong> to answer your enquiry and prepare a quote (steps before a contract), to deliver a project we agreed on (contract), and to send occasional updates only if you opted in (consent). You can withdraw consent at any time.</li>
+          <li><strong>Extra rights:</strong> the right to object to processing, and the right to data portability (a copy of your data in a common format).</li>
+          <li><strong>Cookies:</strong> analytics or marketing cookies are only used after you agree to them.</li>
+          <li><strong>International transfers:</strong> TechByteX is based in India, so your enquiry is handled there. Where we process personal data for a client in the EU/UK, we sign a data processing agreement (DPA) using the Standard Contractual Clauses, and can keep project data in EU or UK hosting.</li>
+          <li><strong>How long we keep it:</strong> enquiries that do not become projects are deleted within 24 months; project records are kept as long as the law requires.</li>
+          <li><strong>Complaints:</strong> you can contact us first, and you also have the right to complain to your local data protection authority (in the UK, the ICO).</li>
+        </ul>
+        <p className="mt-4">To use any of these rights, email us at the address below. We reply within 30 days.</p>
+      </>
+    )
+  },
+  {
     id: "contact",
-    title: "7. Contact Us",
+    title: "8. Contact Us",
     icon: <Mail size={20} />,
     content: (
       <>
@@ -121,11 +142,11 @@ const policySections = [
         <ul className="list-none pl-0 space-y-3 mt-4">
           <li className="flex items-center gap-3">
             <span className="font-bold text-slate-900">By email:</span> 
-            <a href="mailto:privacy@techbytex.in" className="text-[#D62828] hover:underline">privacy@techbytex.in</a>
+            <a href={`mailto:${BUSINESS_FACTS.email}`} className="text-[#D62828] hover:underline">{BUSINESS_FACTS.email}</a>
           </li>
           <li className="flex items-start gap-3">
              <span className="font-bold text-slate-900 whitespace-nowrap">By mail:</span>
-             <span>TechByteX Inc., [Your Physical Address Building], [City, State, Zip Code]</span>
+             <span>TechByteX ({BUSINESS_FACTS.founder}, {BUSINESS_FACTS.founderRole}), {BUSINESS_FACTS.address}, India</span>
           </li>
         </ul>
       </>
@@ -166,7 +187,7 @@ const PrivacyPolicyPage = () => {
             transition={{ delay: 0.2 }}
             className="text-lg text-slate-500 leading-relaxed max-w-2xl mx-auto"
           >
-            Last updated: <span className="font-semibold text-slate-700">[Month Day, Year]</span>
+            Last updated: <span className="font-semibold text-slate-700">10 December 2026</span>
             <br />
             We are committed to protecting your data and your privacy.
           </motion.p>
