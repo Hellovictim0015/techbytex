@@ -2,6 +2,7 @@ import { Geist_Mono, Manrope } from "next/font/google";
 import localFont from "next/font/local";
 import "./globals.css";
 import "./redesign.css";
+import Script from "next/script";
 import Navbar from "./com/Navbar";
 import Footer from "./com/Footer";
 import FloatingContact from "./com/FloatingContact";
@@ -73,6 +74,13 @@ export default function RootLayout({ children }) {
       <body
         className={`${bricolage.variable} ${manrope.variable} ${geistMono.variable} antialiased relative min-h-screen`}
       >
+        <Script src="https://www.googletagmanager.com/gtag/js?id=AW-18536153882" strategy="afterInteractive" />
+        <Script id="google-ads-tag" strategy="afterInteractive">
+          {`window.dataLayer = window.dataLayer || [];
+function gtag(){dataLayer.push(arguments);}
+gtag('js', new Date());
+gtag('config', 'AW-18536153882');`}
+        </Script>
         <Navbar />
         <JsonLd data={[organizationSchema(), localBusinessSchema(), websiteSchema(), serviceSchema()]} />
         {children}
